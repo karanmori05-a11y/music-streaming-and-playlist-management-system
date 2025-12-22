@@ -1,0 +1,116 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    background-color: #1b1b1b;
+    line-height: normal;
+}
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/** Header Styles **/
+header{
+    background-color: #222428;
+    position: sticky;
+    top: 0;
+}
+
+.header.cont{
+    color: white;
+    display: flex;
+    padding: 8px 0;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+}
+
+header a{
+    display: inline-block;
+}
+
+.hamberger-menu,.logo,.search-input,.header-btn{
+    margin-right: 35px;
+}
+
+.hamberger-menu .svg_color{
+    fill: hsla(0,0%,100%,.8);
+}
+
+.logo svg{
+    height: 100px;
+    width: 26px;
+    margin-top: 7px;
+}
+
+.search-input{
+    display:inline-flex;
+    flex-direction: row;
+    align-items: center;
+    max-width: 500px;
+    height: 40px;
+    border-radius: 30px;
+    box-sizing: border-box;
+    padding: 0 10px;
+    flex: 1;
+    cursor: text;
+    color:#8e8e93;
+    font-size: 12px;
+    background-color: #1b1b1b;
+    border: 1px solid hsla(0,0%,100%,.1);
+}
+
+.search-input svg{
+    margin: 5px;
+}
+.search-input .svg_color{
+    fill: #8e8e93;
+}
+
+.search-input input{
+    background-color: transparent;
+    border: none;
+    height: 38px;
+    outline: none;
+    color: white;
+}
+
+.header-btn{
+    background-color: white;
+    color: black;
+    font-size: 12px;
+    line-height: 10px;
+    border: 1px solid white;
+    padding: 9px 20px 7px ;
+    border-radius: 20px;
+    margin-right: 0;
+}
+
+/** Header Styles End **/
+
+/** Navigation Styles Start **/
+
+.navigation-menu{
+     background-color: #1b1b1b;
+     position: sticky;
+     top: 60px;
+     min-height: 60px;
+}
+
+.nav-cont{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.nav-link{
+    color: hsla(0,0%,80%,.9);
+    font-size: 16px;
+    line-height: 20px;
+    text-decoration: none;
+    margin-right: 30px;
+    letter-spacing: -.09px;
+    text-transform: capitalize;
+}
+/** Navigation Styles End **/
